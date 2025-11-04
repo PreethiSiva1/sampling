@@ -36,6 +36,7 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 13. Link to documentation and any additional sources used
 
 
+
 # Your Changes
 
 ## Part A - Survey Design: 
@@ -44,26 +45,34 @@ The number of your chosen topic: `#`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of the survey is to collect data and understand why there is high turnover rate over the past few months within the entry and lower-level positions, across various departments. Additionally, we will also study what changes need to be implemented to improve employee satisfaction and retention of employees in- return. 
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population-  all the current employees in the entry and lower-level positions and the employees who have left from the entry and lower-level positions over the past few months.
+
+Sampling frame- all current employees in the entry and lower-level positions. We would also collect data from those who have left, however, as they are no longer the employees, it would be more challenging to recieve data from them.
+
+Sampling unit- every individual employee.
+
+Our overall sampling strategy is to sample 250 employees across the firm in the lower-level and entry level positions. We will ensure there are atleast 5-10 representations from all departments. We will implement stratified sampling approach to ensure random sampling and representation of the employees.
+
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. On a scale of 1 to 10, how much do you currently enjoy working at [Company Name]?
+2. On a scale of 1 to 10, how do you rate the overall office environment (including collaboration spaces)?
+3. On a scale of 1 to 10, how do you rate the company’s hybrid work policy?
+4. On a scale of 1 to 10, how do you rate the overall office environment (including collaboration spaces)?
+5. Do you feel you are being paid adequately for your work?
+☐ Yes  ☐ No
+6. Over the past 3 months, do you feel you have received sufficient mentorship and support from your manager?
+☐ Yes  ☐ No
+7. Do you feel you have been provided with the appropriate training to perform your job effectively?
+☐ Yes  ☐ No
+ 
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +80,39 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+Sample type : Two stage sampling design. This helps us to understand how participating units were chosen to be part of the survey.
+Sample size : 40000
+Target population : Canadians
+Sampling frame : 50,000. This includes all persons 15 years of age and older living in the ten provinces of Canada. It excludes full-time (residing for more than six months) residents of institutions.
+Survey mode(s) : Calls were made to landline and cellular telephone numbers.
+Timeline : 2018-09-04 to 2018-12-28
+Response rate : 41.9%
+Weights : Bootstrap weights were used for the survey
+Data processing : the process of converting the data (all the survey data that is collected through this survey) into insights.
+Cleaning, imputation, etc : Imputation was undertaken in this report. The report says that "Except in a few cases, all imputations were made using donor records selected through a score function.
+
+Cleaning is the process of correcting any errors we encounter. Steps taken are fixing typos, removing duplicate records. 
+Imputations is the process of filling in incomplete or missing data often done using through mean imputation.  
+
+Sources of error : There are many sources of error in this report- both sampling and non-sampling error.
+
+Sampling error is the error that might occur from a sample but doesnot represent the whole population. 
+Non-sampling errors include :
+    1.coverage error (not all groups being represented in the survey) and 
+    2. non-response error (people selected in the survey not responding). 
+    3. There can also be response errors (incomplete or missing information given be responder) and 
+    4. processing errors (data is handleded incorrectly by the interviewer or analyzer) 
+
+Limitations: There are no limitations listed on the report. A lack of survey respondees can be a potential limitation of the survey. The conductors of the survey were expecting 24,000 responses but only recieved 16,000 responses.
+Limitations are factors that affect the results of the survey.
+
+Link to documentation and any additional sources used:
+
+Link to survey: https://www150.statcan.gc.ca/n1/en/catalogue/45250011
+Additional Source: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
+https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getMainChange&Id=143876
+https://www150.statcan.gc.ca/n1/en/catalogue/89M0033X
+
 ```
 
 ## Rubric
